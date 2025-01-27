@@ -1,5 +1,5 @@
 # Behaviors
-In Pantella, behaviors are the actions that are triggered by the characters in the game. They are responsible for controlling the behaviors of the characters in games by allowing the LLM to trigger behaviors that create game events, or trigger in game scripts. Behaviors can be added in [addons](./Addons.md), the ones in the main directory are the default behaviors that should always be present.
+In Pantella, behaviors are the actions that are triggered by the characters in the game. They are responsible for controlling the behaviors of the characters in games by allowing the LLM to trigger behaviors that create game events, or trigger in game scripts. Behaviors can be added in [addons](./Addons), the ones in the main directory are the default behaviors that should always be present.
 
 ## Base Behavior Class
 The base behavior class is the class that all behaviors should inherit from. It contains the following properties and methods:

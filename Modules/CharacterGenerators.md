@@ -1,5 +1,5 @@
 # Character Generator
-Typically in Pantella either you will prewrite characters and put them in the `./characters/` directory (See the section on writing character JSONs [here](./Characters.md)). Certain models when used with certain inference engines can instead generate characters on the fly using a pydantic model as a schema.
+Typically in Pantella either you will prewrite characters and put them in the `./characters/` directory (See the section on writing character JSONs [here](./Characters)). Certain models when used with certain inference engines can instead generate characters on the fly using a pydantic model as a schema.
 
 ## Character Generator Class
 This is a lot more loose in terms of layout compared to other modules in Pantella, but there are some standardized methods that you'll want to include in your character generator class. The methods are as follows:

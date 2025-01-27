@@ -143,7 +143,7 @@ The typical format is as follows:
 
 This by default is parsed by your selected prompt_style's `game_events` section. There are some special game events that do not follow the standard in the default prompt_style, but typically they're organized in the same way. First is the line_type, then by game_event_title. The arguemnts are formatted into the strain by name. Addons can also have their own prompt_style.json to add their own game events, or they can use game event renderers to create custom formatters for the game events they want to add if they want to make it more interesting.
 
-If you're a mod author and want to add your own custom game events, read over here: [Addons](./Addons.md)
+If you're a mod author and want to add your own custom game events, read over here: [Addons](./Addons)
 
 # Racial Language Settings and NPC Overrides
 `racial_language` is where you can set racial overrides for any part of the `language` of your prompt style. This will let you set specific races to use non-default languages, have specific ways of speaking, etc. without having to set `prompt_style_override`s for all members of a race. Speaking of, `prompt_style_override` can be set in each character JSON to the string name of your prompt_style file. E.g. `nomal_en` is used by default behind the scenes to call `normal_en.json`.
@@ -190,7 +190,7 @@ The prompt style is a JSON file that contains all the information needed to form
   - `summarizing_memory_prompt`: The summarizing memory prompt that is used to indicate the summarizing memory prompt.
   - `summarizing_memory_explanation`: The summarizing memory explanation that is used to indicate the summarizing memory explanation.
   - `intro_message`: The introduction message that is used to indicate the introduction message.
-  - `game_events`: The game events that are used to indicate the game events. You can add custom game events by creating an [addon](/Addons.md).
+  - `game_events`: The game events that are used to indicate the game events. You can add custom game events by creating an [addon](/Addons).
     - `time_update`: The time update that is used to indicate the time update.
     - `player_started_combat`: The player started combat that is used to indicate the player started combat.
     - `player`: The player that is used to indicate the player.
