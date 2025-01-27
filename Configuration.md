@@ -170,7 +170,7 @@ The auto save generated characters setting in the `config.json` file is used to 
 The language model settings in the `config.json` file are used to configure the behavior of the language model in Pantella. The language model settings include the language model type setting, the language model model setting, the language model device setting, the language model temperature setting, the language model top_k setting, the language model top_p setting, the language model length penalty setting, the language model repetition penalty setting, the language model speed setting, the language model num beams setting, the language model use cached latents setting, the language model use preloaded latents setting, the language model use text splitting setting, the language model stream chunk size setting, the language model banned voice models setting, and the language model default model setting.
 
 #### `inference_engine` (string)
-The `inference_engine` setting is used to specify the inference engine to use for the language model. You can read more about the inference engines over [here](/Modules/InferenceEngines). The `inference_engine` setting can be set to one of the following values:
+The `inference_engine` setting is used to specify the inference engine to use for the language model. You can read more about the inference engines over [here](/InferenceEngines). The `inference_engine` setting can be set to one of the following values:
 - `default`: Use the default inference engine for the language model. This is `openai_api` by default.
 - `openai_api`: Use the OpenAI API Standard for inference. This is what you use for interfacing with OpenAI and OpenRouter.
 - `anthropic_api`: Use the Anthropic API Standard for inference. This is what you use for interfacing with Anthropic.
@@ -178,7 +178,7 @@ The `inference_engine` setting is used to specify the inference engine to use fo
 - `transformers`: Use the Hugging Face Transformers API for inference. This is what you use for interfacing with Hugging Face Transformers. This is what you use for interfacing with Transformer models without a server.
 
 #### `tokenizer_type` (string)
-The `tokenizer_type` setting is used to specify the tokenizer type to use for the language model. You can read more about the tokenizer types over [here](/Modules/Tokenizers). The `tokenizer_type` setting can be set to one of the following values:
+The `tokenizer_type` setting is used to specify the tokenizer type to use for the language model. You can read more about the tokenizer types over [here](/Tokenizers). The `tokenizer_type` setting can be set to one of the following values:
 - `default`: Use the default tokenizer for the language model. This is variable based on the model, and it's recommended to leave this at default unless you know what you're doing.
 - `tiktoken`: Use the TikToken tokenizer for the language model. This is what you use for interfacing with TikToken.
 - `embedding` This is a sketchy tokenizer that can be used for remote models that don't expose their tokenizer. It's not recommended to use this unless you know what you're doing. It's much slower than the other tokenizers and doesn't always work.
@@ -281,7 +281,7 @@ The `character_type` setting is used to specify the character type to use for th
 - `skyrim`: Use the Skyrim character type.
 
 #### `cot_enabled` (bool)
-The `cot_enabled` setting is used to specify whether the CoT is enabled. The `cot_enabled` setting can be set to `True` or `False`. The default value is `False`. You can read more about the CoT [here](/Modules/InferenceEngines).
+The `cot_enabled` setting is used to specify whether the CoT is enabled. The `cot_enabled` setting can be set to `True` or `False`. The default value is `False`. You can read more about the CoT [here](/InferenceEngines).
 
 #### `temperature` (float)
 The `temperature` setting is used to specify the temperature for the conversation manager. The `temperature` setting can be set to any float value. The default value is `0.8`.
@@ -484,7 +484,7 @@ The `tts_engine` setting is used to specify the TTS engine to use. The `tts_engi
 - `oute_tts`
 - `GPT-SoVITS`
 
-You can read more about each TTS in the [Available Text To Speech Engines](/Modules/TextToSpeech) section.
+You can read more about each TTS in the [Available Text To Speech Engines](/TextToSpeech) section.
 
 #### `end_conversation_wait_time` (int)
 The `end_conversation_wait_time` setting is used to specify the wait time at the end of a conversation. The `end_conversation_wait_time` setting can be set to any integer value. The default value is `1`.
