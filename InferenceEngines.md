@@ -248,7 +248,7 @@ print("importing example.py")
 from src.logging import logging, time
 import src.utils as utils
 from src.inference_engines.base_llm import base_LLM, TestCoT, get_schema_description
-logging.info("imported base_LLM")
+logging.info("imported example.py")
 
 inference_engine_name = "example"
 
