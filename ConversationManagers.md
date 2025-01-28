@@ -24,7 +24,7 @@ The conversation manager class is a class that manages conversations in games. T
 Initializes the conversation manager. The `config` parameter is the config of the conversation manager. The `initialize` parameter is a boolean that determines if the conversation manager should be initialized.
 
 ### `setup_character(self, character_info)` Method
-Sets up the character that the player has selected. The adds the character info loaded from the [character database](/Character Database) to the [characters manager](/Characters Manager), which instantiates the character manager and sets the active character. Then the character manager is returned.
+Sets up the character that the player has selected. The adds the character info loaded from the [character database](/CharacterDatabase) to the [characters manager](/CharactersManager), which instantiates the character manager and sets the active character. Then the character manager is returned.
 
 ### `update_game_state(self)` Method
 Updates the game state of the character. This method is called at each step of the conversation to update the game state of the character.

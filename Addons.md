@@ -10,13 +10,13 @@ Addons are comprised of a metadata.json file and several folders with python scr
 
 Addons can also include a `characters` directory that contains character files. These character files can be used to define custom characters that can be used in the game. You can read more about characters and their associated files in the [Characters](/Characters) page.
 
-Addons can also include a `voice_samples` directory that contains more dictionaries labeled with two letter language codes, and within *those* directories, the voice samples for the characters in the addon. This can also be used to add voice samples for any character in the base game lacking a voice. You can read more about voice samples and their associated files in the [Text To Speech](/Text To Speech) page.
+Addons can also include a `voice_samples` directory that contains more dictionaries labeled with two letter language codes, and within *those* directories, the voice samples for the characters in the addon. This can also be used to add voice samples for any character in the base game lacking a voice. You can read more about voice samples and their associated files in the [Text To Speech](/TextToSpeech) page.
 
 Addons can also include a `behaviors` directory that contains behavior files. These behavior files can be used to define custom behaviors that can be used in the game. You can read more about behaviors and their associated files in the [Behaviors](/Behaviors) page.
 
 Addons can also include a `game_event_renderers` directory that contains python scripts that render game events. These scripts can be used to render custom game events that are sent to Pantella. You can read more about game event renderers below.
 
-Addons can finally also include a `prompt_style.json` file that contains custom prompt styles. This file can be used to define custom prompt styles that can be used in the game. You can read more about prompt styles and their associated files in the [Prompt Style Info](/Prompt Style Info) page and below.
+Addons can finally also include a `prompt_style.json` file that contains custom prompt styles. This file can be used to define custom prompt styles that can be used in the game. You can read more about prompt styles and their associated files in the [Prompt Style Info](/PromptStyleInfo) page and below.
 
 There are going to be more parts to addons in the future, but for now, this is the basic structure of an addon.
 
@@ -141,4 +141,4 @@ This will render the line "You have arrived at the Bannered Mare." when the game
 
 ## Addons - The Future
 
-In the future, Pantella will have a more robust system for creating addons. This will allow addons to include new inference engines, new character generators, new behavior managers, and more. This will allow for a more modular system that can be extended by the community. If you have any ideas for addons, feel free to share them in the #general channel on the [Pantella Discord server](https://discord.gg/M7Zw8mBY6r). If you would like to learn more about the modules in Pantella, you can read about them in the [Modules](/Modules) page.
+In the future, Pantella will have a more robust system for creating addons. This will allow addons to include new inference engines, new character generators, new behavior managers, and more. This will allow for a more modular system that can be extended by the community. If you have any ideas for addons, feel free to share them in the #general channel on the [Pantella Discord server](https://discord.gg/M7Zw8mBY6r). If you would like to learn more about the modules in Pantella, you can read about them in the [Modules](./Modules) page.

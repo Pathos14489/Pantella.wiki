@@ -170,7 +170,7 @@ The auto save generated characters setting in the `config.json` file is used to 
 The language model settings in the `config.json` file are used to configure the behavior of the language model in Pantella. The language model settings include the language model type setting, the language model model setting, the language model device setting, the language model temperature setting, the language model top_k setting, the language model top_p setting, the language model length penalty setting, the language model repetition penalty setting, the language model speed setting, the language model num beams setting, the language model use cached latents setting, the language model use preloaded latents setting, the language model use text splitting setting, the language model stream chunk size setting, the language model banned voice models setting, and the language model default model setting.
 
 #### `inference_engine` (string)
-The `inference_engine` setting is used to specify the inference engine to use for the language model. You can read more about the inference engines over [here](/Inference Engines). The `inference_engine` setting can be set to one of the following values:
+The `inference_engine` setting is used to specify the inference engine to use for the language model. You can read more about the inference engines over [here](/InferenceEngines). The `inference_engine` setting can be set to one of the following values:
 - `default`: Use the default inference engine for the language model. This is `openai_api` by default.
 - `openai_api`: Use the OpenAI API Standard for inference. This is what you use for interfacing with OpenAI and OpenRouter.
 - `anthropic_api`: Use the Anthropic API Standard for inference. This is what you use for interfacing with Anthropic.
@@ -209,7 +209,7 @@ The `reload_buffer` setting is used to specify the number of messages to keep in
 ### Prompt Style Settings
 
 #### `prompt_style` (str)
-The `prompt_style` setting is used to specify the prompt style to use for the conversation manager. The `prompt_style` setting can be set to any valid prompt style. The default value is `default`. The default is `normal_en` which is the default prompt style for the English language. This can be set to the prompt_style slug of any prompt style you have installed. See more about prompt styles over [here](/Prompt Style Info).
+The `prompt_style` setting is used to specify the prompt style to use for the conversation manager. The `prompt_style` setting can be set to any valid prompt style. The default value is `default`. The default is `normal_en` which is the default prompt style for the English language. This can be set to the prompt_style slug of any prompt style you have installed. See more about prompt styles over [here](/PromptStyleInfo).
 
 #### `behavior_style` (str)
 The `behavior_style` setting is used to specify the behavior style to use for the conversation manager. The `behavior_style` setting can be set to any valid behavior style. The default value is `normal`.
@@ -281,7 +281,7 @@ The `character_type` setting is used to specify the character type to use for th
 - `skyrim`: Use the Skyrim character type.
 
 #### `cot_enabled` (bool)
-The `cot_enabled` setting is used to specify whether the CoT is enabled. The `cot_enabled` setting can be set to `True` or `False`. The default value is `False`. You can read more about the CoT [here](/Inference Engines).
+The `cot_enabled` setting is used to specify whether the CoT is enabled. The `cot_enabled` setting can be set to `True` or `False`. The default value is `False`. You can read more about the CoT [here](/InferenceEngines).
 
 #### `temperature` (float)
 The `temperature` setting is used to specify the temperature for the conversation manager. The `temperature` setting can be set to any float value. The default value is `0.8`.
@@ -484,7 +484,7 @@ The `tts_engine` setting is used to specify the TTS engine to use. The `tts_engi
 - `oute_tts`
 - `GPT-SoVITS`
 
-You can read more about each TTS in the [Available Text To Speech Engines](/Text To Speech) section.
+You can read more about each TTS in the [Available Text To Speech Engines](/TextToSpeech) section.
 
 #### `end_conversation_wait_time` (int)
 The `end_conversation_wait_time` setting is used to specify the wait time at the end of a conversation. The `end_conversation_wait_time` setting can be set to any integer value. The default value is `1`.
@@ -864,19 +864,19 @@ The ConfigLoader class is responsible for loading the settings from the `config.
 - `load_addons(self)`: A method that loads the addons from the `./addons/` directory. See more about addons over [here](/Addons).
 - `get_addon(self, addon_slug)`: A method that returns the addon with the specified name.
 - `get_behavior_styles(self)`: A method that returns a list of available behavior styles.
-- `prompts`: A property that returns the prompts defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `stop`: A property that returns the stop values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `BOS_token`: A property that returns the BOS_token values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `EOS_token`: A property that returns the EOS_token values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `message_signifier`: A property that returns the message_signifier values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `role_seperator`: A property that returns the role_seperator values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `message_separator`: A property that returns the message_separator values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `message_format`: A property that returns the message_format values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `system_name`: A property that returns the system_name values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `user_name`: A property that returns the user_name values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `assistant_name`: A property that returns the assistant_name values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `language`: A property that returns the language values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
-- `racial_language`: A property that returns the racial_language values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+- `prompts`: A property that returns the prompts defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `stop`: A property that returns the stop values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `BOS_token`: A property that returns the BOS_token values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `EOS_token`: A property that returns the EOS_token values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `message_signifier`: A property that returns the message_signifier values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `role_seperator`: A property that returns the role_seperator values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `message_separator`: A property that returns the message_separator values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `message_format`: A property that returns the message_format values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `system_name`: A property that returns the system_name values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `user_name`: A property that returns the user_name values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `assistant_name`: A property that returns the assistant_name values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `language`: A property that returns the language values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
+- `racial_language`: A property that returns the racial_language values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 - `set_prompt_style(self, llm):` - Set the prompt style for the conversation manager
 - `set_behavior_style(self, behavior_style):` - Set the behavior style for the conversation manager
 - `default(self)`: A method that returns the default settings for the application.
@@ -916,43 +916,43 @@ A method that returns the addon with the specified name.
 A method that returns a list of available behavior styles.
 
 ### `prompts` Property
-A property that returns the prompts defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the prompts defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `stop` Property
-A property that returns the stop values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the stop values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `BOS_token` Property
-A property that returns the BOS_token values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the BOS_token values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `EOS_token` Property
-A property that returns the EOS_token values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the EOS_token values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `message_signifier` Property
-A property that returns the message_signifier values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the message_signifier values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `role_seperator` Property
-A property that returns the role_seperator values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the role_seperator values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `message_separator` Property
-A property that returns the message_separator values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the message_separator values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `message_format` Property
-A property that returns the message_format values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the message_format values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `system_name` Property
-A property that returns the system_name values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the system_name values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `user_name` Property
-A property that returns the user_name values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the user_name values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `assistant_name` Property
-A property that returns the assistant_name values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the assistant_name values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `language` Property
-A property that returns the language values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the language values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `racial_language` Property
-A property that returns the racial_language values defined in your currently selected prompt style. See more about prompt styles over [here](/Prompt Style Info).
+A property that returns the racial_language values defined in your currently selected prompt style. See more about prompt styles over [here](/PromptStyleInfo).
 
 ### `set_prompt_style(self, llm)` Method
 Set the prompt style for the conversation manager
