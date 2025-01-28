@@ -1,4 +1,4 @@
-# InferenceEngines
+# Inference Engines
 Pantella has abstracted various methods of interfacing with LLMs as "Inference Engines". Inference Engines are created to add support to Pantella for different ways of running LLMs. The Inference Engine class is a base class that is inherited by the specific Inference Engine classes. The Inference Engine class contains the basic methods and properties that are required for all Inference Engines. The specific Inference Engine classes contain the methods and properties that are specific to the LLM that they are interfacing with. The Inference Engine class contains the following methods and properties:
 
 ## Inference Engine Class
