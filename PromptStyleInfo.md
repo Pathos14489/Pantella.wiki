@@ -190,7 +190,7 @@ The prompt style is a JSON file that contains all the information needed to form
   - `summarizing_memory_prompt`: The summarizing memory prompt that is used to indicate the summarizing memory prompt.
   - `summarizing_memory_explanation`: The summarizing memory explanation that is used to indicate the summarizing memory explanation.
   - `intro_message`: The introduction message that is used to indicate the introduction message.
-  - `game_events`: The game events that are used to indicate the game events. You can add custom game events by creating an [addon](/Addons).
+  - `game_events`: The game events that are used to indicate the game events. You can add custom game events by creating an [addon](./Addons).
     - `time_update`: The time update that is used to indicate the time update.
     - `player_started_combat`: The player started combat that is used to indicate the player started combat.
     - `player`: The player that is used to indicate the player.
