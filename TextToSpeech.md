@@ -30,9 +30,9 @@ TTS modules are how Pantella loads TTS modules and uses them to synthesize audio
 - `lip_gen(self, voiceline, final_voiceline_file)`: Generates a lip file using FaceFXWrapper and FonixData.cdf.
 - `debug(self, final_voiceline_file)`: Plays the voiceline from the script if debug_mode is enabled.
 - `play_voiceline(self, final_voiceline_file, volume=0.5)`: Plays the voiceline from the script if debug_mode is enabled.
-- `_say(self, voiceline, voice_model="Female Sultry", volume=0.5)`: Says a voiceline for the voice model specified using the TTS. This is not the method you should be changing in your TTS module.
+- `_say(self, voiceline, voice_model="Female Sultry", volume=0.5)`: Says a voiceline for the voice model specified using the TTS. This is not a method you should be changing in your TTS module.
 
-The `synthesize` method is the generic wrapper method for `_synthesize` that synthesizes the audio for the character specified using TTS. This is not the method you should be changing in your TTS module. The `_synthesize` method is the method you should be changing in your TTS module. The `_synthesize` method synthesizes the text passed as a parameter with the voice model specified in the character object. This is the method you should be changing in your TTS module.
+The `synthesize` method is the generic wrapper method for `_synthesize` that synthesizes the audio for the character specified using TTS. The `synthesize` is not the method you should be changing in your TTS module. The `_synthesize` method is the method you should be changing in your TTS module. The `_synthesize` method synthesizes the text passed as a parameter with the voice model specified in the character object.
 
 ## Method Details
 ### `__init__(self, conversation_manager)` Method
