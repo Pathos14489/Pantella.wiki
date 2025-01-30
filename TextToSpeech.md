@@ -31,6 +31,9 @@ TTS modules are how Pantella loads TTS modules and uses them to synthesize audio
 - `debug(self, final_voiceline_file)`: Plays the voiceline from the script if debug_mode is enabled.
 - `play_voiceline(self, final_voiceline_file, volume=0.5)`: Plays the voiceline from the script if debug_mode is enabled.
 - `_say(self, voiceline, voice_model="Female Sultry", volume=0.5)`: Says a voiceline for the voice model specified using the TTS. This is not a method you should be changing in your TTS module.
+- `default_voice_model_settings`: Returns the default voice model settings for the selected TTS module.
+- `voice_model_settings_path`: Returns the path to the voice model settings for the selected TTS module.
+- `voice_model_settings`: Returns the voice model settings for the selected TTS module for the specified voice model.
 
 The `synthesize` method is the generic wrapper method for `_synthesize` that synthesizes the audio for the character specified using TTS. The `synthesize` is not the method you should be changing in your TTS module. The `_synthesize` method is the method you should be changing in your TTS module. The `_synthesize` method synthesizes the text passed as a parameter with the voice model specified in the character object.
 
@@ -83,6 +86,15 @@ Plays the voiceline from the script if debug_mode is enabled. This method plays 
 ### `_say(self, voiceline, voice_model="Female Sultry", volume=0.5)` Method
 Says a voiceline for the voice model specified using the TTS. This method says a voiceline for the voice model specified using the TTS.
 
+### `default_voice_model_settings` Property
+Returns the default voice model settings for the selected TTS module. This method returns the default voice model settings for the selected TTS module.
+
+### `voice_model_settings_path(self, voice_model)` Method
+Returns the path to the voice model settings for the selected TTS module. This method returns the path to the voice model settings for the selected TTS module.
+
+### `voice_model_settings(self, voice_model)` Method
+Returns the voice model settings for the selected TTS module for the specified voice model. This method returns the voice model settings for the selected TTS module for the specified voice model.
+
 ## Inheriting from the Base TTS Module
 When creating a new TTS module, you should inherit from the base TTS module. This allows you to use the methods and properties defined in the base TTS module. To inherit from the base TTS module, you should use the following code:
 
@@ -103,9 +115,19 @@ class Synthesizer(base_tts.base_Synthesizer):
         logging.info(f"Initializing {self.tts_slug}...")
         logging.info(f"Initialized {self.tts_slug}")
 
+    @property
+    def default_voice_model_settings(self):
+        """Return the default settings for the voice model"""
+        # Return the default voice model settings for the selected TTS module
+        return {
+            "transcription:": "The transcription for the voice model sample if this uses voice cloning that requires transcriptions",
+            # Other default voice model settings...
+        }
+
     def _synthesize(self, voiceline, voice_model, voiceline_location, aggro=0):
         # Synthesize the audio for the character specified using the TTS
         # This is the method you should be changing in your TTS module
+        voice_model_settings = self.voice_model_settings(voice_model)
         # Other code...
         logging.info(f"Synthesizing voiceline: {voiceline}")
         logging.info(f"Using voice model: {voice_model}")
