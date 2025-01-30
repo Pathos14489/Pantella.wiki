@@ -35,9 +35,16 @@ For the purposes of this explanation, lets presume you're using the current defa
   "system_name": "system",
   "user_name": "user",
   "assistant_name": "assistant",
+  "force_speaker": false,
   "roleplay_inverted": false,
   "roleplay_prefix": "*",
-  "roleplay_suffix": "*"
+  "roleplay_prefix_aliases": [
+      "("
+  ],
+  "roleplay_suffix": "*",
+  "roleplay_suffix_aliases": [
+      ")"
+  ]
 }
 ```
 So if we take that format, `[BOS_token][role][role_seperator][name][message_signifier][content][EOS_token][message_signifier]`, and start replacing parts of it, I'm sure you'll start getting the idea how this works. Lets fill out just what's in the prompt style first:
@@ -165,6 +172,7 @@ The prompt style is a JSON file that contains all the information needed to form
   - `system_name`: The name of the system role.
   - `user_name`: The name of the user role.
   - `assistant_name`: The name of the assistant role.
+  - `force_speaker`:  Determines if the speaker is forced to the name of the active character.
   - `roleplay_inverted`: The roleplay inverted that is used to determine if the roleplay is inverted.
   - `roleplay_prefix`: The roleplay prefix that is used to indicate the beginning of a roleplay.
   - `roleplay_prefix_aliases`: The roleplay prefix aliases that are used to indicate the beginning of a roleplay.
